@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+	<title>FreshHarvest - Snacks</title>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+
+	<link href="https://fonts.googleapis.com/css?family=Poppins:200,300,400,500,600,700,800&display=swap"
+		rel="stylesheet">
+	<link href="https://fonts.googleapis.com/css?family=Lora:400,400i,700,700i&display=swap" rel="stylesheet">
+	<link href="https://fonts.googleapis.com/css?family=Amatic+SC:400,700&display=swap" rel="stylesheet">
+
+	<link rel="stylesheet" href="css/open-iconic-bootstrap.min.css">
+	<link rel="stylesheet" href="css/animate.css">
+
+	<link rel="stylesheet" href="css/owl.carousel.min.css">
+	<link rel="stylesheet" href="css/owl.theme.default.min.css">
+	<link rel="stylesheet" href="css/magnific-popup.css">
+
+	<link rel="stylesheet" href="css/aos.css">
+
+	<link rel="stylesheet" href="css/ionicons.min.css">
+
+	<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+	<link rel="stylesheet" href="css/bootstrap-datepicker.css">
+	<link rel="stylesheet" href="css/jquery.timepicker.css">
+
+
+	<link rel="stylesheet" href="css/flaticon.css">
+	<link rel="stylesheet" href="css/icomoon.css">
+	<link rel="stylesheet" href="css/style.css">
+	<style>
+		.button {
+			background: green;
+			color: white;
+			border-radius: 5px;
+			outline: none;
+			border: none;
+			padding: 5px;
+			width: 100%;
+			cursor: pointer;
+		}
+
+		.width-100 {
+			width: 100%;
+
+		}
+	</style>
+</head>
+
+<body class="goto-here">
+	
+	<nav class="navbar navbar-expand-lg navbar-dark ftco_navbar bg-dark ftco-navbar-light" id="ftco-navbar">
+		<div class="container" style="max-width: 90%;margin: 0 auto;">
+			<div>
+				<button style="padding: 0px;" class="navbar-toggler" type="button" data-toggle="collapse" data-target="#ftco-nav"
+					aria-controls="ftco-nav" aria-expanded="false" aria-label="Toggle navigation">
+					<span class="oi oi-menu"></span>
+				</button>
+				<a class="navbar-brand" href="index.html">FreshHarvest</a>
+			</div>
+			<div class="collapse navbar-collapse" id="ftco-nav">
+				<ul class="navbar-nav ml-auto">
+					<li class="nav-item"><a href="index.html" class="nav-link">Home</a></li>
+					<li class="nav-item"><a href="shop.html" class="nav-link">Shop</a></li>
+					<li class="nav-item"><a href="about.html" class="nav-link">About</a></li>
+					<li class="nav-item"><a href="contact.html" class="nav-link">Contact</a></li>
+
+				</ul>
+			</div>
+			<div style="display: flex;align-items: center;position: relative;">
+				<div>
+					<a class="nav-item cta cta-colored"><a href="cart.html" class="nav-link">
+						<div style="color: grey;font-size: 25px;"
+						class="icon-shopping_cart" ></div>
+						<div id="cart-count" class="cart-count">[0]</div></a></a>
+				</div>
+				
+	
+                <a class="login-button" id="loggedOut" href="login.html">Login/SignUp</a>
+				<div>
+					<a style="display: none;align-items: center;" id="loggedIn" onclick="logout()">
+						<span>
+							<i class="fa fa-user-circle" style="font-size:25px">
+
+							</i>
+						</span>
+						<span style="padding-left: 5px;">logOut</span>
+					</a>
+				</div>
+			</div>
+			
+		</div>
+	</nav>
+	<!-- END nav -->
+
+	<div class="hero-wrap hero-bread" style="background-image: url('images/bg_1.jpg');">
+		<div class="container">
+			<div class="row no-gutters slider-text align-items-center justify-content-center">
+				<div class="col-md-9 ftco-animate text-center">
+					<p class="breadcrumbs"><span class="mr-2"><a href="index.html">Home</a></span> <span>Products</span>
+					</p>
+					<h1 class="mb-0 bread" style="background-color: #3b2810;">Snacks</h1>
+				</div>
+			</div>
+		</div>
+	</div>
+	<section class="ftco-section" style="padding: 1rem;">
+		<div class="container">
+			<div class="row justify-content-center">
+				<div class="col-md-10 text-center">
+					<ul class="product-category">
+						<li><a href="shop.html">Vegetables</a></li>
+						<li><a href="fruits.html">snacks</a></li>
+						<li><a href="snacks.html">Snacks</a></li>
+						<li><a href="beverages.html">Beverages</a></li>
+						<li><a href="kitchenneeds.html">Kitchken-Needs</a></li>
+					</ul>
+				</div>
+			</div>
+			<section id="home" style="text-align: center;padding: 1rem;">
+				<h2>Buy Fresh snacks Online</h2>
+				<p>Order your favorite snacks conveniently from our digital market.</p>
+			</section>
+			<h2 style="text-align: center;padding-bottom: 1rem;">Available Products</h2>
+			<div class="row" id="vegetables-container"></div>
+		</div>
+	</section>
+	<footer class="ftco-footer ftco-section">
+		<div class="container">
+			<div class="row">
+				<div class="mouse">
+					<a href="#" class="mouse-icon">
+						<div class="mouse-wheel"><span class="ion-ios-arrow-up"></span></div>
+					</a>
+				</div>
+			</div>
+			<div class="row mb-5">
+				<div class="col-md">
+					<div class="ftco-footer-widget mb-4">
+						<h2 class="ftco-heading-2">FreshHarvest</h2>
+						<p>Far far away, behind the bustling streets and iconic landmarks like Charminar and Hussain Sagar, lies the vibrant city of Hyderabad."</p>
+					</div>
+				</div>
+				<div class="col-md">
+					<div class="ftco-footer-widget mb-4 ml-md-5">
+						<h2 class="ftco-heading-2">Menu</h2>
+						<ul class="list-unstyled">
+							<li><a href="shop.html" class="py-2 d-block">Shop</a></li>
+							<li><a href="about.html" class="py-2 d-block">About</a></li>
+							<li><a href="contact.html" class="py-2 d-block">Contact Us</a></li>
+						</ul>
+					</div>
+				</div>
+				<div class="col-md-4">
+					<div class="ftco-footer-widget mb-4">
+						<h2 class="ftco-heading-2">Help</h2>
+						<div class="d-flex">
+							<ul class="list-unstyled mr-l-5 pr-l-3 mr-4">
+								<li><a href="#" class="py-2 d-block">FAQs</a></li>
+								<li><a href="#" class="py-2 d-block">Terms &amp; Conditions</a></li>
+								<li><a href="#" class="py-2 d-block">Privacy Policy</a></li>
+							</ul>
+						</div>
+					</div>
+				</div>
+				<div class="col-md">
+					<div class="ftco-footer-widget mb-4">
+						<h2 class="ftco-heading-2">Have a Questions?</h2>
+						<div class="block-23 mb-3">
+							<ul>
+								<li><a href="#"><span class="icon icon-phone"></span><span class="text">+91
+											8521479632</span></a></li>
+								<li><a href="#"><span class="icon icon-envelope"></span><span
+											class="text">info@yourdomain.com</span></a></li>
+							</ul>
+						</div>
+					</div>
+				</div>
+			</div>
+			<div class="row">
+				<div class="col-md-12 text-center">
+
+					<p><!-- Link back to Colorlib can't be removed. Template is licensed under CC BY 3.0. -->
+						Copyright &copy;
+						<script>document.write(new Date().getFullYear());</script> All rights reserved
+						<!-- Link back to Colorlib can't be removed. Template is licensed under CC BY 3.0. -->
+					</p>
+				</div>
+			</div>
+		</div>
+	</footer>
+
+
+
+	<!-- loader -->
+	<div id="ftco-loader" class="show fullscreen"><svg class="circular" width="48px" height="48px">
+			<circle class="path-bg" cx="24" cy="24" r="22" fill="none" stroke-width="4" stroke="#eeeeee" />
+			<circle class="path" cx="24" cy="24" r="22" fill="none" stroke-width="4" stroke-miterlimit="10"
+				stroke="#F96D00" />
+		</svg></div>
+
+
+	<script src="js/jquery.min.js"></script>
+	<script src="js/jquery-migrate-3.0.1.min.js"></script>
+	<script src="js/popper.min.js"></script>
+	<script src="js/bootstrap.min.js"></script>
+	<script src="js/jquery.easing.1.3.js"></script>
+	<script src="js/jquery.waypoints.min.js"></script>
+	<script src="js/jquery.stellar.min.js"></script>
+	<script src="js/owl.carousel.min.js"></script>
+	<script src="js/jquery.magnific-popup.min.js"></script>
+	<script src="js/aos.js"></script>
+	<script src="js/jquery.animateNumber.min.js"></script>
+	<script src="js/bootstrap-datepicker.js"></script>
+	<script src="js/scrollax.min.js"></script>
+	<script
+		src="https://maps.googleapis.com/maps/api/js?key=AIzaSyBVWaKrjvy3MaE7SQ74_uJiULgl1JY0H2s&sensor=false"></script>
+	<script src="js/google-map.js"></script>
+	<script src="js/main.js"></script>
+	<script src="js/snacks.js"></script>
+	<script>
+		function updateCartCount() {
+			const cartCountElement = document.getElementById('cart-count');
+			const carts = JSON.parse(localStorage.getItem('cart')) || [];
+			console.log(carts);
+			cartCountElement.textContent = carts.length;
+		}
+        function updateTotalMoney() {
+    const cart = JSON.parse(localStorage.getItem('cart')) || [];
+    const totalMoney = cart.reduce((total, item) => total + item.price * item.quantity, 0);
+    localStorage.setItem('totalMoney', totalMoney);
+    document.getElementById('total-money').innerText = totalMoney.toFixed(2);
+}
+		function getData(){
+			const container = document.getElementById('vegetables-container');
+			snacks.forEach(vegetable => {
+				const vegetableCard = document.createElement('div');
+				vegetableCard.classList.add('col-md-6', 'col-lg-4');
+
+				vegetableCard.innerHTML = `
+					<div class="product">
+						<a href="#" class="img-prod" style='text-align:center'>
+							<img class="img-fluid" src="${vegetable.img}" alt="${vegetable.name}" style="width: 200px; height: 200px;">
+						</a>
+						<div class="text py-3 pb-4 px-3 text-center">
+							<h3>${vegetable.name}</h3>
+							<div class="d-flex">
+								<div style='width:100%;text-align:center'>
+									<p class="price"><span>${vegetable.quantity} ${vegetable.quantityType}:  ₹${vegetable.price}</span></p>
+								</div>
+							</div>
+							<div class="d-flex px-3 width-100">
+								<div class="m-auto d-flex width-100">
+									<a href="#" onclick="addToCart(${vegetable.id})" class="buy-now d-flex justify-content-center align-items-center mx-1 width-100">
+										<button class='button'>Add to cart</button>
+									</a>
+								</div>
+							</div>
+						</div>
+					</div>
+				`;
+				container.appendChild(vegetableCard);
+			})
+			
+		}
+        function logout() {
+            localStorage.clear();
+			window.location.href = 'login.html';
+        }
+		function addToCart(vegetableId) {
+            const cart = JSON.parse(localStorage.getItem('cart')) || [];
+				const vegetable = snacks.find(v => v.id === vegetableId);
+				const existingItemIndex = cart.findIndex(item => item.id === vegetableId);
+				if (existingItemIndex !== -1) {
+					cart[existingItemIndex].quantity += vegetable.quantity;
+				} else {
+					cart.push(vegetable);
+				}
+				localStorage.setItem('cart', JSON.stringify(cart));
+				updateCartCount();
+                updateTotalMoney();
+			}
+            function loggedInUser() {
+			const login = JSON.parse(localStorage.getItem('loggedIn'))
+			if (login === null) {
+				document.getElementById('loggedOut').style.display = 'block';
+			} else {
+				document.getElementById('loggedOut').style.display = 'none';
+				document.getElementById('loggedIn').style.display = 'flex';
+			}
+
+		}
+		$(document).ready(function () {
+			const cart = JSON.parse(localStorage.getItem('cart')) || [];
+			getData();
+			updateCartCount();
+            loggedInUser();
+		});
+	</script>
+</body>
+
+</html>
